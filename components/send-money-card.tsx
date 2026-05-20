@@ -39,6 +39,10 @@ const sendingCountries: Country[] = [
   { code: "FI", name: "Finland", currency: "EUR", currencySymbol: "€", flag: "🇫🇮", rate: 0.86 },
   { code: "NL", name: "Netherlands", currency: "EUR", currencySymbol: "€", flag: "🇳🇱", rate: 0.86 },
   { code: "DK", name: "Denmark", currency: "DKK", currencySymbol: "kr", flag: "🇩🇰", rate: 0.12 },
+  { code: "BE", name: "Belgium", currency: "EUR", currencySymbol: "€", flag: "🇧🇪", rate: 0.86 },
+  { code: "CH", name: "Switzerland", currency: "CHF", currencySymbol: "Fr", flag: "🇨🇭", rate: 0.89 },
+  { code: "ES", name: "Spain", currency: "EUR", currencySymbol: "€", flag: "🇪🇸", rate: 0.86 },
+  { code: "PT", name: "Portugal", currency: "EUR", currencySymbol: "€", flag: "🇵🇹", rate: 0.86 },
 ]
 
 const receivingCountries: Country[] = [
